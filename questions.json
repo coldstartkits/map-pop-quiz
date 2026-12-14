@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "answer": 1,
+    "note": "Canberra is the federal capital, in the Australian Capital Territory.",
+    "source": "https://www.britannica.com/place/Canberra"
+  },
+  {
+    "question": "Which river flows through Vienna, Bratislava, Budapest and Belgrade?",
+    "options": [
+      "Rhine",
+      "Elbe",
+      "Danube",
+      "Vistula"
+    ],
+    "answer": 2,
+    "note": "Those four national capitals all sit on the Danube.",
+    "source": "https://www.britannica.com/place/Danube-River"
+  },
+  {
+    "question": "Which country completely surrounds Lesotho?",
+    "options": [
+      "South Africa",
+      "Botswana",
+      "Mozambique",
+      "Namibia"
+    ],
+    "answer": 0,
+    "note": "Lesotho is a landlocked country surrounded by South African territory.",
+    "source": "https://www.britannica.com/place/Lesotho"
+  },
+  {
+    "question": "Which two oceans does the Panama Canal connect?",
+    "options": [
+      "Pacific and Indian",
+      "Atlantic and Indian",
+      "Atlantic and Arctic",
+      "Atlantic and Pacific"
+    ],
+    "answer": 3,
+    "note": "The canal crosses the Isthmus of Panama between the Atlantic and Pacific oceans.",
+    "source": "https://www.britannica.com/topic/Panama-Canal"
+  },
+  {
+    "question": "Which two countries share Lake Titicaca?",
+    "options": [
+      "Chile and Argentina",
+      "Peru and Bolivia",
+      "Peru and Ecuador",
+      "Brazil and Paraguay"
+    ],
+    "answer": 1,
+    "note": "Lake Titicaca straddles the Peru–Bolivia border in the Andes.",
+    "source": "https://www.britannica.com/place/Lake-Titicaca"
+  },
+  {
+    "question": "What strait connects the Mediterranean Sea and the Atlantic Ocean?",
+    "options": [
+      "Bosporus",
+      "Strait of Hormuz",
+      "Strait of Gibraltar",
+      "Strait of Malacca"
+    ],
+    "answer": 2,
+    "note": "The Strait of Gibraltar links the Mediterranean and the Atlantic between southern Spain and northwestern Africa.",
+    "source": "https://www.britannica.com/place/Strait-of-Gibraltar"
+  },
+  {
+    "question": "In which country is Mount Kilimanjaro?",
+    "options": [
+      "Tanzania",
+      "Kenya",
+      "Uganda",
+      "Ethiopia"
+    ],
+    "answer": 0,
+    "note": "Kilimanjaro is in northeastern Tanzania, near the Kenyan border.",
+    "source": "https://www.britannica.com/place/Kilimanjaro"
+  },
+  {
+    "question": "In which ocean is Madagascar?",
+    "options": [
+      "Atlantic",
+      "Pacific",
+      "Arctic",
+      "Indian"
+    ],
+    "answer": 3,
+    "note": "Madagascar lies in the southwestern Indian Ocean, off southeastern Africa.",
+    "source": "https://www.britannica.com/place/Madagascar"
+  },
+  {
+    "question": "Most of the Atacama Desert lies in which country?",
+    "options": [
+      "Ecuador",
+      "Chile",
+      "Uruguay",
+      "Colombia"
+    ],
+    "answer": 1,
+    "note": "The Atacama lies primarily in northern Chile, along South America’s Pacific coast.",
+    "source": "https://www.britannica.com/place/Atacama-Desert"
+  },
+  {
+    "question": "Which waterway links the Black Sea and the Sea of Marmara?",
+    "options": [
+      "Dardanelles",
+      "Suez Canal",
+      "Bosporus",
+      "Strait of Gibraltar"
+    ],
+    "answer": 2,
+    "note": "The Bosporus joins the Black Sea to the Sea of Marmara and separates parts of European and Asian Türkiye.",
+    "source": "https://www.britannica.com/place/Bosporus"
+  }
+]
