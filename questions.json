@@ -9,7 +9,8 @@
     ],
     "answer": 1,
     "note": "Canberra is the federal capital, in the Australian Capital Territory.",
-    "source": "https://www.britannica.com/place/Canberra"
+    "source": "https://www.britannica.com/place/Canberra",
+    "tier": "easy"
   },
   {
     "question": "Which river flows through Vienna, Bratislava, Budapest and Belgrade?",
@@ -21,7 +22,8 @@
     ],
     "answer": 2,
     "note": "Those four national capitals all sit on the Danube.",
-    "source": "https://www.britannica.com/place/Danube-River"
+    "source": "https://www.britannica.com/place/Danube-River",
+    "tier": "medium"
   },
   {
     "question": "Which country completely surrounds Lesotho?",
@@ -33,7 +35,8 @@
     ],
     "answer": 0,
     "note": "Lesotho is a landlocked country surrounded by South African territory.",
-    "source": "https://www.britannica.com/place/Lesotho"
+    "source": "https://www.britannica.com/place/Lesotho",
+    "tier": "medium"
   },
   {
     "question": "Which two oceans does the Panama Canal connect?",
@@ -45,7 +48,8 @@
     ],
     "answer": 3,
     "note": "The canal crosses the Isthmus of Panama between the Atlantic and Pacific oceans.",
-    "source": "https://www.britannica.com/topic/Panama-Canal"
+    "source": "https://www.britannica.com/topic/Panama-Canal",
+    "tier": "easy"
   },
   {
     "question": "Which two countries share Lake Titicaca?",
@@ -57,7 +61,8 @@
     ],
     "answer": 1,
     "note": "Lake Titicaca straddles the Peru–Bolivia border in the Andes.",
-    "source": "https://www.britannica.com/place/Lake-Titicaca"
+    "source": "https://www.britannica.com/place/Lake-Titicaca",
+    "tier": "hard"
   },
   {
     "question": "What strait connects the Mediterranean Sea and the Atlantic Ocean?",
@@ -69,7 +74,8 @@
     ],
     "answer": 2,
     "note": "The Strait of Gibraltar links the Mediterranean and the Atlantic between southern Spain and northwestern Africa.",
-    "source": "https://www.britannica.com/place/Strait-of-Gibraltar"
+    "source": "https://www.britannica.com/place/Strait-of-Gibraltar",
+    "tier": "medium"
   },
   {
     "question": "In which country is Mount Kilimanjaro?",
@@ -81,7 +87,8 @@
     ],
     "answer": 0,
     "note": "Kilimanjaro is in northeastern Tanzania, near the Kenyan border.",
-    "source": "https://www.britannica.com/place/Kilimanjaro"
+    "source": "https://www.britannica.com/place/Kilimanjaro",
+    "tier": "medium"
   },
   {
     "question": "In which ocean is Madagascar?",
@@ -93,7 +100,8 @@
     ],
     "answer": 3,
     "note": "Madagascar lies in the southwestern Indian Ocean, off southeastern Africa.",
-    "source": "https://www.britannica.com/place/Madagascar"
+    "source": "https://www.britannica.com/place/Madagascar",
+    "tier": "easy"
   },
   {
     "question": "Most of the Atacama Desert lies in which country?",
@@ -105,7 +113,8 @@
     ],
     "answer": 1,
     "note": "The Atacama lies primarily in northern Chile, along South America’s Pacific coast.",
-    "source": "https://www.britannica.com/place/Atacama-Desert"
+    "source": "https://www.britannica.com/place/Atacama-Desert",
+    "tier": "medium"
   },
   {
     "question": "Which waterway links the Black Sea and the Sea of Marmara?",
@@ -117,6 +126,696 @@
     ],
     "answer": 2,
     "note": "The Bosporus joins the Black Sea to the Sea of Marmara and separates parts of European and Asian Türkiye.",
-    "source": "https://www.britannica.com/place/Bosporus"
+    "source": "https://www.britannica.com/place/Bosporus",
+    "tier": "hard"
+  },
+  {
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Vancouver",
+      "Montreal"
+    ],
+    "answer": 0,
+    "note": "Ottawa is Canada's capital.",
+    "source": "https://www.britannica.com/place/Canada",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the capital of Brazil?",
+    "options": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "answer": 0,
+    "note": "Brazil's capital is Brasília.",
+    "source": "https://www.britannica.com/place/Brazil",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the capital of Italy?",
+    "options": [
+      "Rome",
+      "Milan",
+      "Naples",
+      "Florence"
+    ],
+    "answer": 0,
+    "note": "Rome is Italy's capital.",
+    "source": "https://www.britannica.com/place/Italy",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the capital of Greece?",
+    "options": [
+      "Athens",
+      "Thessaloniki",
+      "Patras",
+      "Heraklion"
+    ],
+    "answer": 0,
+    "note": "Athens is Greece's capital.",
+    "source": "https://www.britannica.com/place/Greece",
+    "tier": "easy"
+  },
+  {
+    "question": "Which continent surrounds the South Pole?",
+    "options": [
+      "Antarctica",
+      "Asia",
+      "South America",
+      "Australia"
+    ],
+    "answer": 0,
+    "note": "Antarctica lies around the South Pole.",
+    "source": "https://www.britannica.com/place/Antarctica",
+    "tier": "easy"
+  },
+  {
+    "question": "Which is the largest continent?",
+    "options": [
+      "Asia",
+      "Africa",
+      "North America",
+      "Europe"
+    ],
+    "answer": 0,
+    "note": "Asia is the largest continent.",
+    "source": "https://www.britannica.com/place/Asia",
+    "tier": "easy"
+  },
+  {
+    "question": "Which continent is the second largest after Asia?",
+    "options": [
+      "Africa",
+      "North America",
+      "South America",
+      "Europe"
+    ],
+    "answer": 0,
+    "note": "Africa is second in area after Asia.",
+    "source": "https://www.britannica.com/place/Africa",
+    "tier": "easy"
+  },
+  {
+    "question": "Which is the world's largest island, counting Australia as a continent?",
+    "options": [
+      "Greenland",
+      "Iceland",
+      "Madagascar",
+      "Tasmania"
+    ],
+    "answer": 0,
+    "note": "Greenland is the world's largest island.",
+    "source": "https://www.britannica.com/place/Greenland",
+    "tier": "easy"
+  },
+  {
+    "question": "Which country includes Honshu and Hokkaido?",
+    "options": [
+      "Japan",
+      "South Korea",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "answer": 0,
+    "note": "Honshu and Hokkaido are among Japan's four main islands.",
+    "source": "https://www.britannica.com/place/Japan",
+    "tier": "easy"
+  },
+  {
+    "question": "Which mountain has the highest summit above sea level?",
+    "options": [
+      "Mount Everest",
+      "K2",
+      "Mont Blanc",
+      "Kilimanjaro"
+    ],
+    "answer": 0,
+    "note": "Mount Everest is the world's highest mountain above sea level.",
+    "source": "https://www.britannica.com/place/Mount-Everest",
+    "tier": "easy"
+  },
+  {
+    "question": "Which country has two main islands simply called North Island and South Island?",
+    "options": [
+      "New Zealand",
+      "Iceland",
+      "Japan",
+      "Ireland"
+    ],
+    "answer": 0,
+    "note": "New Zealand's two main islands are the North and South islands.",
+    "source": "https://www.britannica.com/place/New-Zealand",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the capital of Portugal?",
+    "options": [
+      "Lisbon",
+      "Porto",
+      "Madrid",
+      "Faro"
+    ],
+    "answer": 0,
+    "note": "Lisbon is Portugal's capital.",
+    "source": "https://www.britannica.com/place/Portugal",
+    "tier": "easy"
+  },
+  {
+    "question": "Which country includes the Canary Islands?",
+    "options": [
+      "Spain",
+      "Portugal",
+      "France",
+      "Italy"
+    ],
+    "answer": 0,
+    "note": "The Canary Islands form part of Spain.",
+    "source": "https://www.britannica.com/place/Canary-Islands",
+    "tier": "easy"
+  },
+  {
+    "question": "Nairobi is the capital of which country?",
+    "options": [
+      "Kenya",
+      "Tanzania",
+      "Uganda",
+      "Ethiopia"
+    ],
+    "answer": 0,
+    "note": "Nairobi is Kenya's capital.",
+    "source": "https://www.britannica.com/place/Kenya",
+    "tier": "easy"
+  },
+  {
+    "question": "Which ocean lies between Asia and the west coast of the Americas?",
+    "options": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+    ],
+    "answer": 0,
+    "note": "The Pacific lies between Asia and Australia on one side and the Americas on the other.",
+    "source": "https://www.britannica.com/place/Pacific-Ocean",
+    "tier": "easy"
+  },
+  {
+    "question": "What is Japan's highest mountain?",
+    "options": [
+      "Mount Fuji",
+      "Mount Aso",
+      "Mount Tate",
+      "Mount Asama"
+    ],
+    "answer": 0,
+    "note": "Mount Fuji is Japan's highest mountain.",
+    "source": "https://www.britannica.com/place/Japan",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the capital of Türkiye?",
+    "options": [
+      "Ankara",
+      "Istanbul",
+      "İzmir",
+      "Antalya"
+    ],
+    "answer": 0,
+    "note": "Ankara is Türkiye's capital.",
+    "source": "https://www.britannica.com/place/Turkey",
+    "tier": "easy"
+  },
+  {
+    "question": "What is the capital of Iceland?",
+    "options": [
+      "Reykjavík",
+      "Akureyri",
+      "Oslo",
+      "Tórshavn"
+    ],
+    "answer": 0,
+    "note": "Iceland's capital is Reykjavík.",
+    "source": "https://www.britannica.com/place/Iceland",
+    "tier": "medium"
+  },
+  {
+    "question": "What is the capital of Chile?",
+    "options": [
+      "Santiago",
+      "Valparaíso",
+      "Lima",
+      "Montevideo"
+    ],
+    "answer": 0,
+    "note": "Santiago is Chile's capital.",
+    "source": "https://www.britannica.com/place/Chile",
+    "tier": "medium"
+  },
+  {
+    "question": "What is the highest peak in the Alps?",
+    "options": [
+      "Mont Blanc",
+      "Matterhorn",
+      "Eiger",
+      "Grossglockner"
+    ],
+    "answer": 0,
+    "note": "Mont Blanc is the highest peak in the Alps.",
+    "source": "https://www.britannica.com/place/Alps",
+    "tier": "medium"
+  },
+  {
+    "question": "Which two seas does the Suez Canal connect?",
+    "options": [
+      "Mediterranean and Red",
+      "Black and Red",
+      "Mediterranean and Black",
+      "Baltic and North"
+    ],
+    "answer": 0,
+    "note": "The canal connects the Mediterranean Sea to the Red Sea.",
+    "source": "https://www.britannica.com/topic/Suez-Canal",
+    "tier": "medium"
+  },
+  {
+    "question": "Into which sea does the Nile drain?",
+    "options": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "Arabian Sea",
+      "Black Sea"
+    ],
+    "answer": 0,
+    "note": "The Nile flows north into the Mediterranean.",
+    "source": "https://www.britannica.com/place/Nile-River",
+    "tier": "medium"
+  },
+  {
+    "question": "Which strait separates Asia and North America at their closest point?",
+    "options": [
+      "Bering Strait",
+      "Drake Passage",
+      "Davis Strait",
+      "Bass Strait"
+    ],
+    "answer": 0,
+    "note": "The Bering Strait separates Asia from North America.",
+    "source": "https://www.britannica.com/place/Bering-Strait",
+    "tier": "medium"
+  },
+  {
+    "question": "Which lake is the deepest in the world?",
+    "options": [
+      "Lake Baikal",
+      "Lake Victoria",
+      "Lake Superior",
+      "Lake Titicaca"
+    ],
+    "answer": 0,
+    "note": "Lake Baikal in Siberia is the world's deepest lake.",
+    "source": "https://www.britannica.com/place/Lake-Baikal",
+    "tier": "medium"
+  },
+  {
+    "question": "Which is Africa's largest lake by area?",
+    "options": [
+      "Lake Victoria",
+      "Lake Malawi",
+      "Lake Turkana",
+      "Lake Tana"
+    ],
+    "answer": 0,
+    "note": "Lake Victoria is the largest lake in Africa.",
+    "source": "https://www.britannica.com/place/Lake-Victoria",
+    "tier": "medium"
+  },
+  {
+    "question": "What narrow land bridge links North and South America?",
+    "options": [
+      "Isthmus of Panama",
+      "Isthmus of Suez",
+      "Strait of Gibraltar",
+      "Bering Strait"
+    ],
+    "answer": 0,
+    "note": "The Isthmus of Panama joins the two continents.",
+    "source": "https://www.britannica.com/place/South-America",
+    "tier": "medium"
+  },
+  {
+    "question": "Mount Everest sits on the border of Nepal and which country?",
+    "options": [
+      "China",
+      "India",
+      "Bhutan",
+      "Pakistan"
+    ],
+    "answer": 0,
+    "note": "The summit is on the border with China's Tibet Autonomous Region.",
+    "source": "https://www.britannica.com/place/Mount-Everest",
+    "tier": "medium"
+  },
+  {
+    "question": "Tasmania is a state of which country?",
+    "options": [
+      "Australia",
+      "New Zealand",
+      "Indonesia",
+      "Papua New Guinea"
+    ],
+    "answer": 0,
+    "note": "Tasmania is an island state of Australia.",
+    "source": "https://www.britannica.com/place/Tasmania",
+    "tier": "medium"
+  },
+  {
+    "question": "What is the world's largest inland body of water?",
+    "options": [
+      "Caspian Sea",
+      "Black Sea",
+      "Lake Superior",
+      "Lake Victoria"
+    ],
+    "answer": 0,
+    "note": "The Caspian Sea is the world's largest inland body of water.",
+    "source": "https://www.britannica.com/place/Caspian-Sea",
+    "tier": "medium"
+  },
+  {
+    "question": "In which ocean is New Zealand?",
+    "options": [
+      "Pacific",
+      "Indian",
+      "Atlantic",
+      "Arctic"
+    ],
+    "answer": 0,
+    "note": "New Zealand lies in the South Pacific.",
+    "source": "https://www.britannica.com/place/New-Zealand",
+    "tier": "medium"
+  },
+  {
+    "question": "Which country spans an archipelago across the equator between the Indian and Pacific oceans?",
+    "options": [
+      "Indonesia",
+      "Japan",
+      "New Zealand",
+      "Sri Lanka"
+    ],
+    "answer": 0,
+    "note": "Indonesia's islands cross the equator between the two oceans.",
+    "source": "https://www.britannica.com/place/Indonesia",
+    "tier": "medium"
+  },
+  {
+    "question": "Which sea is directly north of Africa?",
+    "options": [
+      "Mediterranean Sea",
+      "Baltic Sea",
+      "Coral Sea",
+      "Bering Sea"
+    ],
+    "answer": 0,
+    "note": "The Mediterranean lies along Africa's northern coast.",
+    "source": "https://www.britannica.com/place/Africa",
+    "tier": "medium"
+  },
+  {
+    "question": "Which river has the world's largest drainage basin?",
+    "options": [
+      "Amazon",
+      "Nile",
+      "Danube",
+      "Rhine"
+    ],
+    "answer": 0,
+    "note": "The Amazon has the world's largest drainage basin by area.",
+    "source": "https://www.britannica.com/place/Amazon-River",
+    "tier": "medium"
+  },
+  {
+    "question": "The Blue Nile flows from the highlands of which country?",
+    "options": [
+      "Ethiopia",
+      "Egypt",
+      "Morocco",
+      "Kenya"
+    ],
+    "answer": 0,
+    "note": "The Blue Nile originates in the Ethiopian highlands.",
+    "source": "https://www.britannica.com/place/Nile-River",
+    "tier": "hard"
+  },
+  {
+    "question": "Which set names all three countries on the shores of Lake Victoria?",
+    "options": [
+      "Tanzania, Uganda and Kenya",
+      "Tanzania, Kenya and Ethiopia",
+      "Uganda, Rwanda and Kenya",
+      "Kenya, Tanzania and Mozambique"
+    ],
+    "answer": 0,
+    "note": "Tanzania, Uganda and Kenya border Lake Victoria.",
+    "source": "https://www.britannica.com/place/Lake-Victoria",
+    "tier": "hard"
+  },
+  {
+    "question": "What channel separates Tasmania from the Australian state of Victoria?",
+    "options": [
+      "Bass Strait",
+      "Torres Strait",
+      "Cook Strait",
+      "Tasman Sea"
+    ],
+    "answer": 0,
+    "note": "Bass Strait lies between Tasmania and Victoria.",
+    "source": "https://www.britannica.com/place/Bass-Strait",
+    "tier": "hard"
+  },
+  {
+    "question": "Which channel separates Madagascar from Mozambique?",
+    "options": [
+      "Mozambique Channel",
+      "English Channel",
+      "Palk Strait",
+      "Davis Strait"
+    ],
+    "answer": 0,
+    "note": "The Mozambique Channel runs between Madagascar and Mozambique.",
+    "source": "https://www.britannica.com/place/Mozambique-Channel",
+    "tier": "hard"
+  },
+  {
+    "question": "Which passage lies between Cape Horn and the South Shetland Islands?",
+    "options": [
+      "Drake Passage",
+      "Northwest Passage",
+      "Bering Strait",
+      "Bass Strait"
+    ],
+    "answer": 0,
+    "note": "The Drake Passage runs from Cape Horn to the South Shetland Islands off Antarctica.",
+    "source": "https://www.britannica.com/place/Drake-Passage",
+    "tier": "hard"
+  },
+  {
+    "question": "Lisbon lies on the estuary of which river?",
+    "options": [
+      "Tagus",
+      "Douro",
+      "Ebro",
+      "Guadiana"
+    ],
+    "answer": 0,
+    "note": "Lisbon is built on the Tagus estuary.",
+    "source": "https://www.britannica.com/place/Portugal",
+    "tier": "hard"
+  },
+  {
+    "question": "Which ocean current helps control Chile's coastal climate?",
+    "options": [
+      "Humboldt Current",
+      "Gulf Stream",
+      "Kuroshio Current",
+      "Agulhas Current"
+    ],
+    "answer": 0,
+    "note": "The cold Peru Current, also called the Humboldt Current, influences Chile's climate.",
+    "source": "https://www.britannica.com/place/Chile",
+    "tier": "hard"
+  },
+  {
+    "question": "At which Antarctic station was the surface air temperature of −89.2 °C recorded in 1983?",
+    "options": [
+      "Vostok",
+      "McMurdo",
+      "Palmer",
+      "Rothera"
+    ],
+    "answer": 0,
+    "note": "The reading was recorded at Vostok Station in July 1983.",
+    "source": "https://www.britannica.com/place/Antarctica",
+    "tier": "hard"
+  },
+  {
+    "question": "What is Greenland called in Greenlandic?",
+    "options": [
+      "Kalaallit Nunaat",
+      "Aotearoa",
+      "Sápmi",
+      "Nippon"
+    ],
+    "answer": 0,
+    "note": "Kalaallit Nunaat is Greenland's Greenlandic name.",
+    "source": "https://www.britannica.com/place/Greenland",
+    "tier": "hard"
+  },
+  {
+    "question": "Which isthmus joins Asia and Africa?",
+    "options": [
+      "Isthmus of Suez",
+      "Isthmus of Panama",
+      "Isthmus of Corinth",
+      "Isthmus of Tehuantepec"
+    ],
+    "answer": 0,
+    "note": "The Isthmus of Suez joins Asia and Africa.",
+    "source": "https://www.britannica.com/place/Asia",
+    "tier": "hard"
+  },
+  {
+    "question": "What is the name for the great peninsula that makes up most of Asian Türkiye?",
+    "options": [
+      "Anatolia",
+      "Iberia",
+      "Brittany",
+      "Jutland"
+    ],
+    "answer": 0,
+    "note": "Most of Türkiye is in Anatolia, also called Asia Minor.",
+    "source": "https://www.britannica.com/place/Turkey",
+    "tier": "hard"
+  },
+  {
+    "question": "The Bering Strait joins the Arctic Ocean to which sea?",
+    "options": [
+      "Bering Sea",
+      "North Sea",
+      "Sea of Okhotsk",
+      "Labrador Sea"
+    ],
+    "answer": 0,
+    "note": "The Bering Strait links the Arctic Ocean with the Bering Sea.",
+    "source": "https://www.britannica.com/place/Bering-Strait",
+    "tier": "hard"
+  },
+  {
+    "question": "Which ice sheet is larger than Greenland's?",
+    "options": [
+      "Antarctic Ice Sheet",
+      "Vatnajökull",
+      "Patagonian Ice Field",
+      "None"
+    ],
+    "answer": 0,
+    "note": "Greenland's ice sheet is second in size to Antarctica's.",
+    "source": "https://www.britannica.com/place/Greenland",
+    "tier": "hard"
+  },
+  {
+    "question": "What does Reykjavík mean?",
+    "options": [
+      "Bay of Smokes",
+      "Harbor of Ice",
+      "Northern Lights",
+      "Hill of the Sea"
+    ],
+    "answer": 0,
+    "note": "Reykjavík is translated as Bay of Smokes.",
+    "source": "https://www.britannica.com/place/Iceland",
+    "tier": "hard"
+  },
+  {
+    "question": "Which river runs through Canberra?",
+    "options": [
+      "Molonglo River",
+      "Murray River",
+      "Yarra River",
+      "Derwent River"
+    ],
+    "answer": 0,
+    "note": "Canberra lies astride the Molonglo River.",
+    "source": "https://www.britannica.com/place/Canberra",
+    "tier": "hard"
+  },
+  {
+    "question": "Off which Indonesian island is the Java Trench feature known as Sunda Deep?",
+    "options": [
+      "Java",
+      "Sulawesi",
+      "Bali",
+      "Lombok"
+    ],
+    "answer": 0,
+    "note": "Britannica describes Sunda Deep off Java's southern coast.",
+    "source": "https://www.britannica.com/place/Indian-Ocean",
+    "tier": "hard"
+  },
+  {
+    "question": "The Caspian Sea lies immediately east of which mountain region?",
+    "options": [
+      "Caucasus",
+      "Alps",
+      "Pyrenees",
+      "Atlas"
+    ],
+    "answer": 0,
+    "note": "The Caspian Sea is east of the Caucasus Mountains.",
+    "source": "https://www.britannica.com/place/Caspian-Sea",
+    "tier": "hard"
+  },
+  {
+    "question": "Indonesia shares the island of New Guinea with which country?",
+    "options": [
+      "Papua New Guinea",
+      "Malaysia",
+      "Brunei",
+      "Thailand"
+    ],
+    "answer": 0,
+    "note": "Indonesia and Papua New Guinea share the island of New Guinea.",
+    "source": "https://www.britannica.com/place/Indonesia",
+    "tier": "hard"
+  },
+  {
+    "question": "Lake Baikal lies in which broad region of Russia?",
+    "options": [
+      "Eastern Siberia",
+      "Volga basin",
+      "Northern Caucasus",
+      "Kola Peninsula"
+    ],
+    "answer": 0,
+    "note": "Baikal is in the southern part of eastern Siberia.",
+    "source": "https://www.britannica.com/place/Lake-Baikal",
+    "tier": "hard"
+  },
+  {
+    "question": "Which city is Tasmania's capital?",
+    "options": [
+      "Hobart",
+      "Launceston",
+      "Devonport",
+      "Burnie"
+    ],
+    "answer": 0,
+    "note": "Hobart is the state capital.",
+    "source": "https://www.britannica.com/place/Tasmania",
+    "tier": "hard"
   }
 ]
